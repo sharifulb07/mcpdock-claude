@@ -1,7 +1,7 @@
 {
   "name": "mcpdock",
   "displayName": "MCP Dock",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Find, check and guard the MCP servers you use with Claude Code: server catalog, token counts, security grades, and opt-in checks on MCP tool calls.",
   "author": { "name": "TwoSisTech", "url": "https://www.twosistech.com" },
   "homepage": "https://www.twosistech.com/mcpdock/claude-plugin",
@@ -19,7 +19,6 @@
       "type": "string",
       "title": "Guard mode",
       "description": "What to do when an MCP tool call breaks one of the rules below. off: check nothing. ask: ask you before the call runs. block: stop the call.",
-      "options": ["off", "ask", "block"],
       "default": "off"
     },
     "guard_sql_read_only": {
