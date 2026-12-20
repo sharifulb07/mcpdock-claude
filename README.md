@@ -84,7 +84,7 @@ Your code, prompts, server list, tool calls and scan results are never sent. The
 You need Claude Code 2.1.275 or later, and [Node.js](https://nodejs.org) 20 or later on your PATH. In Claude Code, type:
 
 ```
-/plugin install mcpdock --marketplace sharifulb07/mcpdock-claude
+/plugin install mcpdock --marketplace sharifulb07/mcpdock-claude@full
 ```
 
 ## Help
