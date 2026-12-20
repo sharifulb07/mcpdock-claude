@@ -2,7 +2,7 @@
 
 MCP Dock helps you find, check and guard the MCP servers you use with Claude Code. It comes from the same rules as the [MCP Dock VS Code extension](https://marketplace.visualstudio.com/items?itemName=SharifulIslam.mcpdock-vscode).
 
-This is the full edition, which runs on your computer. The edition for Claude's plugin directory is in the [directory](directory/README.md) folder: it runs nothing on your computer and has no guard.
+This is the full edition, which runs on your computer. The edition for Claude's plugin directory is in the [main branch](https://github.com/sharifulb07/mcpdock-claude/tree/main): it runs nothing on your computer and has no guard.
 
 ## What you can ask
 

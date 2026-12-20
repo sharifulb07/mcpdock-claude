@@ -6,7 +6,7 @@
 
 ## 1.1.0
 
-- New edition in `directory/` for Claude's plugin directory. Its tools run on www.twosistech.com and it has no guard.
+- New edition, now in the `main` branch, for Claude's plugin directory. Its tools run on www.twosistech.com and it has no guard.
 - Tool reviews are much faster with long descriptions.
 
 ## 1.0.0

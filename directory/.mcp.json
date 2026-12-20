@@ -1,9 +1,0 @@
-{
-  "mcpServers": {
-    "mcpdock": {
-      "type": "http",
-      "url": "https://www.twosistech.com/mcpdock/api/mcp",
-      "headers": { "Authorization": "Bearer ${user_config.access_key}" }
-    }
-  }
-}
