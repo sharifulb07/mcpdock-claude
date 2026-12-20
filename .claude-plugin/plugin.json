@@ -1,8 +1,8 @@
 {
-  "name": "mcpdock",
-  "displayName": "MCP Dock",
-  "version": "1.1.1",
-  "description": "Find, check and guard the MCP servers you use with Claude Code: server catalog, token counts, security grades, and opt-in checks on MCP tool calls.",
+  "name": "twosistech-mcpdock",
+  "displayName": "MCP Dock by TwoSisTech",
+  "version": "1.0.0",
+  "description": "Find and check the MCP servers you use with Claude: a catalog of 130+ servers, token estimates, security grades and tool reviews.",
   "author": { "name": "TwoSisTech", "url": "https://www.twosistech.com" },
   "homepage": "https://www.twosistech.com/mcpdock/claude-plugin",
   "repository": "https://github.com/sharifulb07/mcpdock-claude",
@@ -12,56 +12,14 @@
   "termsOfServiceUrl": "https://www.twosistech.com/legal/terms",
   "license": "SEE LICENSE IN LICENSE",
   "icon": "./logo.png",
-  "keywords": ["mcp", "security", "guardrails", "tokens", "audit"],
-  "network": { "hosts": ["www.twosistech.com"] },
+  "keywords": ["mcp", "security", "tokens", "audit"],
   "userConfig": {
-    "guard_mode": {
+    "access_key": {
       "type": "string",
-      "title": "Guard mode",
-      "description": "What to do when an MCP tool call breaks one of the rules below. off: check nothing. ask: ask you before the call runs. block: stop the call.",
-      "default": "off"
-    },
-    "guard_sql_read_only": {
-      "type": "boolean",
-      "title": "Guard: read-only SQL",
-      "description": "Flag SQL in MCP tool calls that writes data or changes the database.",
-      "default": true
-    },
-    "guard_database_servers": {
-      "type": "string",
-      "title": "Guard: database servers",
-      "description": "Comma-separated MCP server names that must stay strictly read-only. Tools on them whose name says they write (insert, delete, migrate and so on) are flagged too.",
+      "title": "MCP Dock access key",
+      "description": "Only for paid plans. Create it in your dashboard at www.twosistech.com/mcpdock/dashboard. Leave it empty to use the free tools.",
+      "sensitive": true,
       "default": ""
-    },
-    "guard_allowed_directories": {
-      "type": "string",
-      "title": "Guard: allowed directories",
-      "description": "Comma-separated directories that file paths in MCP tool calls must stay inside. Use . for the current project. Empty: no limit.",
-      "default": ""
-    },
-    "guard_deny_patterns": {
-      "type": "string",
-      "title": "Guard: deny patterns",
-      "description": "Regular expressions, separated by two semicolons (;;). A call is flagged when any text in it matches.",
-      "default": ""
-    },
-    "guard_commands": {
-      "type": "boolean",
-      "title": "Guard: dangerous commands (Pro)",
-      "description": "Flag destructive shell commands in MCP tool calls, such as deleting a root folder or piping a download into a shell. Needs MCP Dock Pro or Advanced.",
-      "default": false
-    },
-    "guard_network": {
-      "type": "boolean",
-      "title": "Guard: internal network addresses (Pro)",
-      "description": "Flag MCP tool calls that contain the URL of a private or internal address. Needs MCP Dock Pro or Advanced.",
-      "default": false
-    },
-    "check_responses": {
-      "type": "boolean",
-      "title": "Check MCP responses (Pro)",
-      "description": "Warn Claude when an MCP response seems to contain a credential or prompt-injection text. Needs MCP Dock Pro or Advanced.",
-      "default": false
     }
   }
 }

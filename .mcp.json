@@ -1,18 +1,9 @@
 {
   "mcpServers": {
-    "dock": {
-      "command": "node",
-      "args": ["${CLAUDE_PLUGIN_ROOT}/server.mjs"],
-      "env": {
-        "CLAUDE_PLUGIN_OPTION_GUARD_MODE": "${user_config.guard_mode}",
-        "CLAUDE_PLUGIN_OPTION_GUARD_SQL_READ_ONLY": "${user_config.guard_sql_read_only}",
-        "CLAUDE_PLUGIN_OPTION_GUARD_DATABASE_SERVERS": "${user_config.guard_database_servers}",
-        "CLAUDE_PLUGIN_OPTION_GUARD_ALLOWED_DIRECTORIES": "${user_config.guard_allowed_directories}",
-        "CLAUDE_PLUGIN_OPTION_GUARD_DENY_PATTERNS": "${user_config.guard_deny_patterns}",
-        "CLAUDE_PLUGIN_OPTION_GUARD_COMMANDS": "${user_config.guard_commands}",
-        "CLAUDE_PLUGIN_OPTION_GUARD_NETWORK": "${user_config.guard_network}",
-        "CLAUDE_PLUGIN_OPTION_CHECK_RESPONSES": "${user_config.check_responses}"
-      }
+    "mcpdock": {
+      "type": "http",
+      "url": "https://www.twosistech.com/mcpdock/api/mcp",
+      "headers": { "Authorization": "Bearer ${user_config.access_key}" }
     }
   }
 }
