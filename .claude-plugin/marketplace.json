@@ -1,0 +1,12 @@
+{
+  "name": "twosistech",
+  "owner": { "name": "TwoSisTech", "url": "https://www.twosistech.com" },
+  "metadata": { "description": "Claude Code plugins by TwoSisTech" },
+  "plugins": [
+    {
+      "name": "mcpdock",
+      "source": "./",
+      "description": "Find, check and guard the MCP servers you use with Claude Code."
+    }
+  ]
+}

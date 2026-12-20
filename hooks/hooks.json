@@ -1,0 +1,21 @@
+{
+  "description": "Optional checks on MCP tool calls. They do nothing until you turn them on in the plugin's options.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*",
+        "hooks": [
+          { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/guard.mjs", "${CLAUDE_PLUGIN_DATA}"], "timeout": 10 }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "mcp__.*",
+        "hooks": [
+          { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/check-response.mjs", "${CLAUDE_PLUGIN_DATA}"], "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}
