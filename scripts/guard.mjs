@@ -8,7 +8,7 @@ if (options.mode !== "off") {
     reply({ hookEventName: "PreToolUse", permissionDecision, permissionDecisionReason: `MCP Dock guard: ${reason}` });
   try {
     const event = await readEvent();
-    const reason = checkCall({ toolName: event.tool_name, input: event.tool_input, cwd: event.cwd, options, tier: guardTier(process.argv[2]) });
+    const reason = checkCall({ toolName: event.tool_name, input: event.tool_input, cwd: event.cwd, options, tier: guardTier(process.env.CLAUDE_PLUGIN_DATA) });
     if (reason) decide(options.mode === "block" ? "deny" : "ask", reason);
   } catch {
     // The guard is on but couldn't check this call: let the person decide.

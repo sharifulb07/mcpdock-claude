@@ -10,7 +10,7 @@ if (options.checkResponses) {
       toolName: event.tool_name,
       response: event.tool_response,
       options,
-      tier: guardTier(process.argv[2]),
+      tier: guardTier(process.env.CLAUDE_PLUGIN_DATA),
     });
     const notes = [];
     if (secrets.length) notes.push(`It seems to contain credentials (${secrets.join(", ")}): don't repeat them in files, commands or messages.`);

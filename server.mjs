@@ -10,8 +10,8 @@ import { createTools } from "./lib/tools.mjs";
 /** A folder from the environment, unless it is missing or was left as an unfilled ${...}. */
 const folder = (value) => (value && !value.includes("${") ? value : undefined);
 
-const dataDir = folder(process.env.MCPDOCK_DATA_DIR) ?? path.join(os.homedir(), ".claude", "plugins", "data", "mcpdock");
-const projectDir = folder(process.env.MCPDOCK_PROJECT_DIR) ?? process.cwd();
+const dataDir = folder(process.env.CLAUDE_PLUGIN_DATA) ?? path.join(os.homedir(), ".claude", "plugins", "data", "mcpdock");
+const projectDir = folder(process.env.CLAUDE_PROJECT_DIR) ?? process.cwd();
 const { version } = JSON.parse(fs.readFileSync(new URL("./.claude-plugin/plugin.json", import.meta.url), "utf8"));
 
 const guard = () => {

@@ -1,7 +1,7 @@
 {
   "name": "mcpdock",
   "displayName": "MCP Dock",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Find, check and guard the MCP servers you use with Claude Code: server catalog, token counts, security grades, and opt-in checks on MCP tool calls.",
   "author": { "name": "TwoSisTech", "url": "https://www.twosistech.com" },
   "homepage": "https://www.twosistech.com/mcpdock/claude-plugin",

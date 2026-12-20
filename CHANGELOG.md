@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- Commands name only files inside the plugin. The scripts read the data and project folders from their environment.
+
 ## 1.1.0
 
 - New edition in `directory/` for Claude's plugin directory. Its tools run on www.twosistech.com and it has no guard.
